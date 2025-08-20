@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu | Smash Buns</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fffdfb;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu-section h3 {
+      margin-top: 2rem;
+      color: #e94e3c;
+      border-bottom: 2px solid #e94e3c;
+      padding-bottom: 0.5rem;
+      font-size: 1.5rem;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background-color: #fff;
+      border: 1px solid #f0f0f0;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.01);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .menu-item div {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    .menu-item strong {
+      display: inline-block;
+      margin-bottom: 0.3rem;
+      font-size: 1.1rem;
+      color: #222;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      color: #e94e3c;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <h1>Smash Buns</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section" id="menu">
+    <div class="container menu-section">
+      <div class="section-title">
+        <h2>Our Menu</h2>
+      </div>
+
+      <h3>Veg Burgers</h3>
+      <div class="menu-item">
+        <div>
+          <strong>Classic Veggie</strong> – $7<br>
+          Grilled veggie patty, lettuce, tomato, onions, house sauce
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Paneer Supreme</strong> – $9<br>
+          Spicy grilled paneer, mint mayo, lettuce, onions
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Cheesy Crunch</strong> – $8<br>
+          Crispy aloo tikki, cheddar cheese, onions, tangy sauce
+        </div>
+      </div>
+
+      <h3>Sides</h3>
+      <div class="menu-item">
+        <div>
+          <strong>Crinkle Fries</strong> – $3
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Cheese Fries</strong> – $4
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Onion Rings</strong> – $4
+        </div>
+      </div>
+
+      <h3>Shakes</h3>
+      <div class="menu-item">
+        <div>
+          <strong>Vanilla Bean</strong> – $5
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Chocolate Fudge</strong> – $5
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Strawberry Swirl</strong> – $5
+        </div>
+      </div>
+    </div>
+
+<p style="margin-top: 2rem; font-style: italic; color: #777;">Powered by <strong>Tanay</strong> & <strong>Yesha</strong></p>
+
+  </section>
+</body>
+</html>
